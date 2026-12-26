@@ -1,0 +1,78 @@
+# ---------------------------------------------------------------------------
+# Build output (Android, Gradle, Xcode, menu bar app)
+# ---------------------------------------------------------------------------
+build/
+out/
+captures/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# ---------------------------------------------------------------------------
+# Gradle / Kotlin
+# ---------------------------------------------------------------------------
+.gradle/
+.kotlin/
+# keep the wrapper jar: ./gradlew needs it
+!gradle/wrapper/gradle-wrapper.jar
+
+# Machine-specific SDK path and signing secrets
+local.properties
+*.keystore
+*.jks
+keystore.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+.externalNativeBuild/
+.cxx/
+
+# ---------------------------------------------------------------------------
+# Xcode / Swift
+# ---------------------------------------------------------------------------
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+.swiftpm/
+.build/
+Packages/
+Package.resolved
+*.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+# generated icon set from controller/build.sh
+*.iconset/
+
+# ---------------------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# ---------------------------------------------------------------------------
+# Editors / OS
+# ---------------------------------------------------------------------------
+.vscode/
+*.swp
+*~
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+
+# Logs
+*.log
